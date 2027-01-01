@@ -17,8 +17,8 @@ const AboutUsPage = () => {
 
             try{
 
-                const response = await fetch("http://localhost:5000/api/aboutus");
-                // console.log(response);// Response {type: 'cors', url: 'https://reactjsbootstrapprojectoneexpress.onrender.com/api/aboutus', redirected: false, status: 200, ok: true, …}
+                const response = await fetch("https://reactjsbootstrapprojectoneexpress.onrender.com/api/aboutus");
+                // console.log(response);// Response {type: 'cors', url: 'http://localhost:5000/api/aboutus', redirected: false, status: 200, ok: true, …}
 
                 if(!response.ok){
                     throw new Error("Response was not ok.");

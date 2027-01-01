@@ -175,8 +175,8 @@ const CheckoutPage = () => {
 
             try{
 
-                // https://reactjsbootstrapprojectoneexpress.onrender.com/create-payment-intent
-                const {data} = await axios.post(`http://localhost:5000/create-payment-intent`,{
+                // http://localhost:5000/create-payment-intent
+                const {data} = await axios.post(`https://reactjsbootstrapprojectoneexpress.onrender.com/create-payment-intent`,{
                     amount:gdtotal
                 });
 
