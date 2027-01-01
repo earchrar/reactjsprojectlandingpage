@@ -1,0 +1,994 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@200&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-color: hsla(203,100%, 13%, 1);
+    --secondary-color: hsl(330, 87%, 17%);
+    --fruit-color: tomato;
+}
+
+body{
+    font-family: "Source Sans 3", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+
+    margin: 0;
+    padding: 0;
+}
+
+/* Start Back to Tops */
+
+    .back-to-tops{
+        width: 40px;
+        height: 40px;
+        background-color: var(--secondary-color);
+        color: #fff;
+        font-size: 12px;
+        padding: 10px;
+        border-radius: 50%;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        position: fixed;
+        right: 10px;
+        bottom: 10px;
+
+        z-index: 100;
+
+        cursor: pointer;
+    }
+
+/* End Back to Tops */
+
+/* Start Header Section */
+
+    header{
+        height: 100vh;
+        background: linear-gradient(20deg,rgba(0,0,0,0.1),rgba(0,0,0,0.5)),url('./../img/banner/banner2.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+        position: relative;
+    }
+
+    /* Start Navbar Section  */
+
+        .navbar{
+            background: linear-gradient(20deg,rgba(0,0,0,0.1),var(--primary-color));
+            padding: 20px 20px;
+
+            transition: all .5s ease;
+        }
+
+        .navmenus{
+            background: linear-gradient(20deg,rgba(0,0,0,0),var(--primary-color));
+            padding: 10px 20px;
+        }
+
+        .menuitems{
+            color: #fff;
+            font-size: 12px;
+            letter-spacing: 2px;
+
+            transition: color .3s ease;
+        }
+
+        .menuitems:hover{
+            color: skyblue;
+        }
+
+        .lines1,.lines2,.lines3{
+            width: 25px;
+            height: 3px;
+            margin: 6px;
+        }
+
+        .crossxs .lines1{
+            transform: rotate(-45deg) translate(-6px,6px);
+        }
+
+        .crossxs .lines2{
+            opacity: 0;
+        }
+
+        .crossxs .lines3{
+            transform: rotate(45deg) translate(-6px,-6px);
+        }
+
+
+    /* End Navbar Section  */
+
+    /* Start Banner Section  */
+        .banners{
+            width: 80%;
+
+            position: absolute;
+            left: 50%;
+            top: 50%;
+
+            transform: translate(-50%,-50%);
+        }
+
+        .bannerheaders{
+            animation: bnanis 3s;
+        }
+
+        .bannerparagraphs{
+            font-size: 1.1rem;
+
+            animation: bnanis 3s;
+            animation-delay: 2s;
+            animation-fill-mode: backwards;
+        }
+
+        @keyframes bnanis{
+
+            from{
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+
+            to{
+                transform: translateX(-0px);
+                opacity: 1;
+            }
+        }
+
+    /* End Banner Section  */
+
+/* End Header Section */
+
+/* Start About Us Section */
+
+    .aboutss{
+        background: linear-gradient(
+            rgba(0,0,0,0.3),
+            rgba(0,0,0,0.3)
+        ),url('./../img/banner/banner2.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+        position: relative;
+    }
+
+    .aboutss img{
+        width: 300px;
+
+        position: absolute;
+        bottom: 0;
+    }
+
+    .line{
+        width: 30%;
+        height: 1.5px;
+        background-color: #ffffff;
+
+        margin: 3px;
+    }
+
+    .line:nth-of-type(2){
+        width: 20%;
+        height: 1px;
+    }
+
+    .line:nth-of-type(3){
+        width: 10%;
+        height: 0.5px;
+
+        margin-bottom: 30px;
+    }
+
+    .aboutss h5{
+        background-color: #ffff;
+        font-size: 16px;
+        color: #000;
+        border-left: 5px solid red;
+
+        padding: 10px;
+    }
+
+    .aboutss h5 ~ p{
+        text-align: left;
+        color: #ffff;
+        margin: 30px 0;
+    }
+
+/* End About Us Section */
+
+/* Start Property Section  */
+
+    .titles{
+        /* background-color: steelblue; */
+
+        display: inline-block;
+
+        padding: 5px 20px;
+
+        position: relative;
+
+    }
+
+    .titles::before,.titles::after{
+        content: '';
+        width: 20px;
+        height: 20px;
+
+        position: absolute;
+    }
+
+    .titles::before{
+        border-left: 5px solid rgb(113, 37, 184);
+        border-bottom: 5px solid rgb(113, 37, 184);
+
+        left: 0;
+        bottom: 0;
+    }
+
+    .titles::after{
+        border-right: 5px solid rgb(113, 37, 184);
+        border-top: 5px solid rgb(113, 37, 184);
+
+        right: 0;
+        top: 0;
+    }
+
+    .propertylists{
+        color: #777;
+        cursor: pointer;
+    }
+
+    .activeitems{
+        color: var(--secondary-color);
+    }
+
+/* End Property Section  */
+
+/* Start Adv Section  */
+
+    .missions{
+        background-color: var(--primary-color);
+    }
+
+    .missions h3{
+        font-size: 1.9rem;
+    }
+
+    .fromlefts{
+        animation-name: fromleftani;
+        animation-duration: 2s;
+    }
+
+    .fromrights{
+        animation-name: fromrightani;
+        animation-duration: 2s;
+    }
+
+    @keyframes fromleftani{
+
+        0%{
+            transform: translateX(-120px);
+            opacity: 0;
+        }
+
+        100%{
+            transform: translateX(0px);
+            opacity: 1;
+        }
+
+    }
+
+    @keyframes fromrightani{
+
+        from{
+            transform: translateX(30px);
+            opacity: 0;
+        }
+
+        to{
+            transform: translateX(0px);
+            opacity: 1;
+        }
+
+    }
+
+/* End Adv Section  */
+
+/* Start Service Section  */
+
+    .services{
+        background: linear-gradient(
+            var(--secondary-color),
+            var(--primary-color)
+        );
+    }
+
+    .services img{
+        width: 400px;
+        border-radius: 5px;
+        object-fit: cover;
+    }
+
+    .servicecards{
+        width: 400px;
+
+        position: relative;
+
+        overflow: hidden;
+    }
+
+    .servicecards::before{
+        content: 'You may need our Service ? \A\A Try and upgrade your living environemnts \a\a  ';
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.3);
+        color: #fff;
+        font-family: "Font Awesome 7 Free";
+        font-size: 1rem;
+        text-indent: 40px;
+        text-align: center;
+
+        white-space: pre-line;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        position: absolute;
+        left: 0;
+        top: 0;
+    }
+
+    .servicecards img{
+        transition: transform .3s ease;
+    }
+
+    .servicecards:hover::before{
+        content: '';
+        background-color: rgba(0,0,0,0.1);
+    }
+
+    .servicecards:hover img{
+        transform: scale(1.1);
+    }
+
+    .headings{
+        width: 50%;
+        background-color: rgba(0,0,0,0.7);
+        color: #fff;
+        font-size: 15px;
+        padding: 10px 20px;
+        text-align: center;
+
+        position: absolute;
+        right: 0;
+        bottom: 0;
+    }
+
+/* End Service Section  */
+
+/* Start Client Section  */
+
+    .paragraphs{
+        font-size: 18px;
+    }
+
+    ul.clientlists{
+        list-style-type: none;
+
+        padding: 0;
+        margin: 0;
+
+        display: flex;
+    }
+
+    ul.clientlists li{
+        background-color: #f4f4f4;
+        border: 5px solid #e5e5e5;
+
+        padding: 20px 40px;
+        margin: 0 40px;
+
+        transition: all .5s ease;
+    }
+
+    ul.clientlists li:hover{
+        border: 5px solid var(--primary-color);
+        box-shadow: 3px -5px 3px rgba(0,0,0,0.3);
+    }
+
+    ul.clientlists li img{
+        width: 100px;
+    }
+
+    @media(max-width:768px){
+
+        .titles{
+            font-size: 18px;
+        }
+
+        p{
+            font-size: 15px;
+        }
+
+        ul.clientlists li{
+            background-color: #f4f4f4;
+            border: 2px solid #e5e5e5;
+
+            padding: 10px 15px;
+            margin: 0 5px;
+
+            transition: all .5s ease;
+        }
+
+        ul.clientlists li:hover{
+            border: 3px solid var(--primary-color);
+            box-shadow: 1px -2px 1px rgba(0,0,0,0.3);
+        }
+
+        ul.clientlists li img{
+            width: 70px;
+        }
+
+    }
+
+/* End Client Section  */
+
+/* Start Customers Section  */
+
+    .customers{
+        background-image: linear-gradient(
+            rgba(0,0,0,0.7)
+        ),url('./../img/banner/banner3.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+
+        position: relative;
+    }
+
+    .customers .prevs,.nexts{
+        position: absolute;
+    }
+
+    .prevs{
+        left: 40px;
+        top: -50%;
+    }
+
+    .nexts{
+        right: 40px;
+        top: -50%;
+    }
+
+/* End Customers Section  */
+
+/* Start Quotation Section */
+
+    .quotes{
+        background-color: var(--primary-color);
+        padding: 20px 30px;
+        margin: -20px;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        position: relative;
+    }
+
+    .quotes .infos{
+        display: flex;
+        text-align: left;
+    }
+
+    .quotes .btn-calls{
+        width: 170px;
+        height: 50px;
+        background-color: var(--secondary-color);
+        color: #ffffff;
+        border-radius: 50px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        transition: box-shadow .5s ease;
+    }
+
+    .quotes .btn-calls:hover{
+        box-shadow: -3px 5px 5px rgba(0,0,0,0.7);
+    }
+
+/* End Quotation Section   */
+
+/* Start Furniture Section */
+
+    .favicons div:nth-of-type(even){
+        background-color: #eee;
+    }
+
+/* End Furniture Section */
+
+/* Start Contacts Section  */
+
+    .contacts{
+        background-image: linear-gradient(
+            100deg,
+            rgba(0,0,0,0.9) 50%,
+            rgba(0,0,0,0.5) 30%,
+            transparent 100%
+        ),url('./../img/banner/banner3.jpg');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    .contacts h5{
+        color: #ffffff;
+        font-size: 40px;
+    }
+
+    .contacts .form-label{
+        color: #ffffff;
+        display: block;
+    }
+
+    .contacts .inputs{
+        width: 90%;
+        color: #fff;
+        border: none;
+        background: transparent;
+        border-bottom: 2px solid #f4f4f4;
+
+        padding: 5px 20px;
+
+        transition: all .5s ease;
+    }
+
+    .contacts .inputs:focus{
+        outline: none;
+        margin: 5px;
+    }
+
+    .contacts .inputs::placeholder{
+        text-indent: 10px;
+        color: #fff;
+        margin: 10px 0;
+    }
+
+    .btns{
+        width: 90%;
+        background-color: var(--secondary-color);
+    }
+
+    .btns:hover{
+        background-color: var(--primary-color);
+    }
+
+/* End Contacts Section  */
+
+/* Start Footer Section  */
+
+    ul .footerlinks{
+        text-decoration: none;
+        color: #e9e9e9;
+        font-size: 14px;
+
+        transition: all .3s ease;
+    }
+
+    ul .footerlinks:hover{
+        color: orange;
+        border-bottom: 1px solid orange;
+        letter-spacing: 2px;
+    }
+
+/* End Footer Section  */
+
+/* =========================================================
+   Responsive Design for Tablets & Mobile Devices (<= 768px)
+   ========================================================= */
+@media (max-width: 768px) {
+
+    /* 1. General & Titles */
+    .titles {
+        font-size: 20px;
+        padding: 5px 15px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    header,
+    .aboutss,
+    .customers,
+    .contacts {
+        background-attachment: scroll;
+    }
+
+    /* 2. Header & Banner Section */
+    header {
+        height: 85vh;
+    }
+
+    .navbar {
+        padding: 12px 15px;
+    }
+
+    .banners {
+        width: 90%;
+        text-align: center;
+    }
+
+    .bannerheaders {
+        font-size: 1.8rem;
+    }
+
+    .bannerparagraphs {
+        font-size: 0.95rem;
+        animation-delay: 1s;
+    }
+
+    /* 3. About Us Section */
+    .aboutss img {
+        position: static;
+        width: 220px;
+        display: block;
+        margin: 0 auto 20px auto;
+    }
+
+    .aboutss h5 {
+        font-size: 14px;
+    }
+
+    .aboutss h5 ~ p {
+        margin: 20px 0;
+        text-align: justify;
+    }
+
+    /* 4. Adv / Mission Section */
+    .missions h3 {
+        font-size: 1.4rem;
+        margin-top: 15px;
+    }
+
+    /* 5. Service Section  */
+    .servicecards {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto 20px auto;
+    }
+
+    .services img {
+        width: 100%;
+        height: 230px;
+    }
+
+    .servicecards::before {
+        font-size: 0.85rem;
+        text-indent: 0;
+        padding: 0 15px;
+    }
+
+    .headings {
+        width: 65%;
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    /* 6. Client Section */
+    ul.clientlists {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    ul.clientlists li {
+        background-color: #f4f4f4;
+        border: 2px solid #e5e5e5;
+        padding: 10px 15px;
+        margin: 0;
+        transition: all .5s ease;
+    }
+
+    ul.clientlists li:hover {
+        border: 3px solid var(--primary-color);
+        box-shadow: 1px -2px 1px rgba(0, 0, 0, 0.3);
+    }
+
+    ul.clientlists li img {
+        width: 70px;
+    }
+
+    /* 7. Customers Section (Carousel Arrows) */
+    .prevs {
+        left: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    .nexts {
+        right: 10px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    /* 8. Quotation Section */
+    .quotes {
+        flex-direction: column;
+        text-align: center;
+        margin: 0;
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .quotes .infos {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .quotes .btn-calls {
+        width: 150px;
+        height: 45px;
+        font-size: 14px;
+    }
+
+    /* 9. Contacts Section */
+    .contacts {
+        background-image: linear-gradient(
+                rgba(0, 0, 0, 0.85),
+                rgba(0, 0, 0, 0.75)
+        ), url('./../img/banner/banner3.jpg');
+    }
+
+    .contacts h5 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .contacts .inputs,
+    .btns {
+        width: 100%;
+    }
+
+    /* 10. Back to Top Button */
+    .back-to-tops {
+        right: 15px;
+        bottom: 15px;
+        padding: 6px 9px;
+        font-size: 14px;
+    }
+}
+
+/* =========================================================
+   Extra Small Mobile Devices (<= 480px)
+   ========================================================= */
+@media (max-width: 480px) {
+
+    .bannerheaders {
+        font-size: 1.4rem;
+    }
+
+    .bannerparagraphs {
+        font-size: 0.85rem;
+    }
+
+    .titles {
+        font-size: 17px;
+    }
+
+    .aboutss img {
+        width: 180px;
+    }
+
+    .servicecards {
+        max-width: 100%;
+    }
+
+    .services img {
+        height: 200px;
+    }
+
+    .headings {
+        width: 75%;
+        font-size: 12px;
+    }
+
+    ul.clientlists li img {
+        width: 55px;
+    }
+
+    .contacts h5 {
+        font-size: 24px;
+    }
+}
+
+/* =========================================================
+   Ultra-Small Mobile Screens (<= 320px) - Updated
+   ========================================================= */
+@media (max-width: 320px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+        max-width: 320px;
+    }
+
+    p {
+        font-size: 13.5px;
+        line-height: 1.5;
+    }
+
+    .titles {
+        font-size: 15px;
+        padding: 4px 10px;
+    }
+
+    .titles::before,
+    .titles::after {
+        width: 14px;
+        height: 14px;
+    }
+
+    /* 2. Header & Navbar */
+    header {
+        height: 80vh;
+    }
+
+    .navbar,
+    .navmenus {
+        padding: 8px 10px;
+    }
+
+    .menuitems {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .banners {
+        width: 92%;
+    }
+
+    .bannerheaders {
+        font-size: 1.25rem;
+        line-height: 1.3;
+    }
+
+    .bannerparagraphs {
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .aboutss img {
+        width: 150px;
+        margin-bottom: 15px;
+    }
+
+    .aboutss h5 {
+        font-size: 12.5px;
+        padding: 8px;
+        border-left-width: 4px;
+    }
+
+    .aboutss h5 ~ p {
+        margin: 15px 0;
+        font-size: 13px;
+    }
+
+    .missions h3 {
+        font-size: 1.15rem;
+    }
+
+    .servicecards {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .services img {
+        height: 170px;
+    }
+
+    .servicecards::before {
+        text-indent: 0;
+        font-size: 0.75rem;
+        padding: 0 10px;
+    }
+
+    .headings {
+        width: 80%;
+        font-size: 11px;
+        padding: 6px 8px;
+    }
+
+    /* 6. Client Section */
+    ul.clientlists {
+        gap: 8px;
+    }
+
+    ul.clientlists li {
+        padding: 8px 10px;
+    }
+
+    ul.clientlists li img {
+        width: 45px;
+    }
+
+    /* 7. Customers Section (Arrows) */
+    .prevs {
+        left: 5px;
+    }
+
+    .nexts {
+        right: 5px;
+    }
+
+    /* 8. Quotation Section */
+    .quotes {
+        padding: 18px 12px;
+        gap: 12px;
+    }
+
+    .quotes .btn-calls {
+        width: 130px;
+        height: 40px;
+        font-size: 12.5px;
+    }
+
+    .contacts h5 {
+        font-size: 20px;
+    }
+
+    .contacts .inputs {
+        width: 100%;
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+
+    .contacts .inputs:focus {
+        margin: 0;
+        border-bottom-color: skyblue;
+    }
+
+    .contacts .inputs::placeholder {
+        text-indent: 0;
+        font-size: 12.5px;
+    }
+
+    .btns {
+        width: 100%;
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    /* 10. Footer & Back to Top */
+    ul .footerlinks {
+        font-size: 12px;
+    }
+
+    .back-to-tops {
+        right: 10px;
+        bottom: 10px;
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+}
+
+/* Start Breadcrumb Section */
+
+    .breadcrumb-darks .breadcrumb-item + .breadcrumb-item::before {
+        color: #fff !important;
+        opacity: 0.7;
+    }
+
+
+/* End Breadcrumb Section */

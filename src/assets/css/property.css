@@ -1,0 +1,17 @@
+.filters{
+    display: inline-block;
+}
+
+.slide-wrap{
+    overflow: hidden;
+}
+
+.slide-inner {
+    animation: uiSlide 0.5s cubic-bezier(0.37, 0, 0.63, 1);
+}
+
+@keyframes uiSlide {
+    from { transform: translateX(-100%); }
+    to   { transform: translateX(0); }
+}
+
