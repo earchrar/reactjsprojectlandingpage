@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+html,body{
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
 :root{
     --primary-color: hsla(203,100%, 13%, 1);
     --secondary-color: hsl(330, 87%, 17%);
@@ -475,7 +480,7 @@ body{
     .quotes{
         background-color: var(--primary-color);
         padding: 20px 30px;
-        margin: -20px;
+        margin: 0;
 
         display: flex;
         justify-content: space-between;
@@ -664,13 +669,16 @@ body{
     /* 5. Service Section  */
     .servicecards {
         width: 100%;
-        max-width: 350px;
-        margin: 0 auto 20px auto;
+        max-width: 400px;
+        position: relative;
+        overflow: hidden;
     }
 
     .services img {
         width: 100%;
-        height: 230px;
+        max-width: 400px;
+        border-radius: 5px;
+        object-fit: cover;
     }
 
     .servicecards::before {
@@ -687,15 +695,20 @@ body{
 
     /* 6. Client Section */
     ul.clientlists {
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+
+        display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 10px;
+        gap: 20px;
     }
 
     ul.clientlists li {
         background-color: #f4f4f4;
-        border: 2px solid #e5e5e5;
-        padding: 10px 15px;
+        border: 5px solid #e5e5e5;
+        padding: 20px 40px;
         margin: 0;
         transition: all .5s ease;
     }
