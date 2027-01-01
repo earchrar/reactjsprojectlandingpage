@@ -2,7 +2,8 @@ import {createSlice,createAsyncThunk} from '@reduxjs/toolkit'
 import axios from 'axios'
 
 export const fetchClientsays = createAsyncThunk('contacts/fetchClientsays',async () => {
-    const res = await axios.get('http://localhost:5000/api/contacts/clientsays');
+    // http://localhost:5000/api/contacts/clientsays
+    const res = await axios.get('https://reactjsbootstrapprojectoneexpress.onrender.com/api/contacts/clientsays');
     return res.data;
 });
 
